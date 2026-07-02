@@ -1,0 +1,5 @@
+# Input/Output binaries
+*.bin
+
+#Program executable
+srd_ecc
